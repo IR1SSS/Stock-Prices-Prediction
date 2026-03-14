@@ -1,0 +1,29 @@
+stock-price-prediction
+
+data/
+    raw/
+        stocks.csv
+    processed/
+
+notebooks/
+    eda.ipynb
+
+src/
+    config.py
+    fetch_api_data.py
+    preprocessing.py
+    feature_engineering.py
+    train_model.py
+    evaluate_model.py
+    predict_latest.py
+
+models/
+    trained_model.pkl
+
+results/
+    figures/
+    metrics.json
+
+requirements.txt
+README.md
+main.py

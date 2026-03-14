@@ -1,0 +1,29 @@
+Stock Price Prediction System
+
+Historical Dataset (Kaggle)
+        │
+        ▼
+Data Preprocessing
+        │
+        ▼
+Feature Engineering
+        │
+        ▼
+Model Training
+(Random Forest / XGBoost)
+        │
+        ▼
+Model Evaluation
+(MAE / RMSE / R²)
+        │
+        ▼
+Saved Model
+        │
+        ▼
+Yahoo Finance API
+        │
+        ▼
+Latest Data Processing
+        │
+        ▼
+Next-Day Price Prediction
